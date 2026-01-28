@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+- family-names: "Andre"
+  given-names: "Robin"
+  orcid: "https://orcid.org/0009-0003-8717-6411"
+- family-names: "Wilkes"
+  given-names: "Gabriel"
+  orcid: "https://orcid.org/0000-0002-1027-2734"
+- family-names: "Kuehnel"
+  given-names: "Nico"
+  orcid: "https://orcid.org/0000-0003-0527-8653"
+title: "mobitoppMATSimCouplingNG"
+version: 1.0.0
+date-released: 2026-01-28
+url: "https://github.com/kit-ifv/mobitoppMATSimCouplingNG"
